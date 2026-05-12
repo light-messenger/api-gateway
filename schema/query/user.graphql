@@ -1,0 +1,13 @@
+type UserQuery {
+    get(input: GetInput!): User
+}
+
+type User {
+    id: ID!
+    nickname: String!
+    registeredAt: Time! 
+}
+
+input GetInput {
+    id: ID!
+}

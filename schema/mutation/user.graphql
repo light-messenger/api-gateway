@@ -1,0 +1,8 @@
+type UserMutation {
+    create(input: CreateInput!): ID!
+}
+
+input CreateInput {
+	nickname: String!
+	password: String!
+}

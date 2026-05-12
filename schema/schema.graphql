@@ -1,0 +1,9 @@
+scalar Time
+
+type Query {
+    userQuery: UserQuery
+}
+
+type Mutation {
+    userMutation: UserMutation
+}
